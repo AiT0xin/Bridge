@@ -1,69 +1,50 @@
 # Bridge
 
-A companion app for watch enthusiasts. Bridge tracks what the watch world is talking
-about, shows a set of live watch faces, and gathers the day's watch journalism into
-one place.
+<p align="center">
+  <img src="app-icon.png" width="144" alt="Bridge app icon" />
+</p>
 
-**Version 3**
-<img width="2500" height="1250" alt="BRIDGE v3 1" src="https://github.com/user-attachments/assets/88110611-141b-4078-8090-6f23628f64e8" />
+<p align="center"><strong>An independent horology platform for iPhone.</strong><br />
+For collectors and enthusiasts who want a more considered way to follow watches—and remember the pieces that matter.</p>
 
-Bridge is an independent passion project. It is not affiliated with any watch
-manufacturer or publication. There are no accounts, no tracking, and no data
-collection.
+<img width="2500" height="1250" alt="Bridge Version 3 on iPhone" src="https://github.com/user-attachments/assets/88110611-141b-4078-8090-6f23628f64e8" />
 
-This repository is a showcase. It describes the project and shows what it looks like.
-The source code is kept private.
+Bridge brings watch journalism, original interactive clocks, industry perspective,
+and a personal Watchbox into one refined mobile experience. Created by Owin Tan as an
+independent passion project, it is designed for the pleasure of looking closer: at the
+objects on your wrist, the stories behind them, and the culture moving around them.
 
-## Two versions
+This repository is a visual showcase of Bridge. The application source is private.
 
-- Version 3: A native iOS app, built in SwiftUI with full features.
-- Version 2: Is a web App that runs in the browser and can be added to the home screen, with no App Store and no expiry.
+## A more thoughtful way to follow watches
 
-## Insight
+### Read what matters
 
-Insight is a live picture of watch brand sentiment. It counts how often brands and
-models are mentioned across watch publications and enthusiast forums, then estimates
-how positive or negative each mention is. Each bubble is sized by how much a brand is
-being discussed and coloured by sentiment, running from red for negative through
-orange for mixed to green for positive. A small arrow and percentage show how a
-brand's sentiment has moved since the previous window.
+Bridge gathers recent writing from respected watch publications into a calm, focused
+reading list with search and a full reader. It keeps the day’s conversation within
+reach without turning it into noise.
 
-The figures are produced away from the phone by a scheduled job that reads public
-watch coverage, aggregates it to the brand level, and publishes a small summary file
-that both versions read. No individual posts, authors, or usernames are ever stored
-or shown. The brand list is not fixed: when a maker starts appearing across several
-publications, Bridge picks it up on its own, so the chart reflects what is actually
-being written about rather than a hand kept list.
+### See the conversation move
 
-## Clocks
+Insight maps the watch world in motion. It surfaces which brands and models are being
+talked about, and how that conversation is shifting—turning a broad stream of coverage
+into a clear, living picture of attention and sentiment.
 
-Clocks is a carousel of original watch faces, each one drawn and animated in the app
-rather than shown as a picture. They keep real time and include a world timer, a
-perpetual calendar, a chronograph, and a flip clock, among others.
+### Keep time beautifully
 
-## Articles
+Clocks is a collection of original, living watch faces drawn for the app. From world
+time and perpetual calendars to chronographs and flip clocks, each face keeps real
+time and rewards a second look.
 
-Articles collects recent writing from a set of respected watch publications into a
-single reading list, with search and a full reader.
+### Build your Watchbox
 
-## How the sentiment is estimated
+Bridge is also a personal place for the watches that stay with you: a private Watchbox
+for documenting the pieces in your collection and the stories attached to them.
 
-Sentiment is not one model's guess. Three separate language models read each piece of
-text and their results are combined: VADER, TweetNLP RoBERTa, and nlptown BERT.
-Mention counts are exact, because they come from plain text matching. Sentiment is an
-estimate and will sometimes be wrong, most often where enthusiast language is playful
-or ironic. The sample is drawn from watch media, which tends to be positive overall,
-so differences between brands carry more meaning than any single score.
+## Built for iPhone, with more to come
 
-## Built with
+Bridge is evolving into a full iOS app for the App Store. A lightweight web edition is
+also available to explore today at [bridge-web-ten.vercel.app](https://bridge-web-ten.vercel.app/).
 
-- SwiftUI and WidgetKit for the native iOS app
-- Next.js, as a Progressive Web App, for the web version
-- A Swift aggregation job with a three-model Python sentiment pipeline, run on a
-  schedule rather than on the device
-- A documented, self-assessed process aligned with the practices of ISO 9001,
-  ISO/IEC 27001, and ISO/IEC 42001
-
-## Privacy
-
-Bridge is inline with GDPR; it has no account system and collects no personal information.
+The project remains independent and is not affiliated with any watch manufacturer or
+publication. It has no account system, no tracking, and no data collection.
